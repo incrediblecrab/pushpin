@@ -111,6 +111,9 @@
     "package": "vsce package",
     "publish": "vsce publish"
   },
+  "vsce": {
+    "dependencies": false
+  },
   "devDependencies": {
     "@types/node": "16.x",
     "@types/vscode": "^1.74.0",
